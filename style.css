@@ -1,0 +1,10 @@
+body{
+    margin-top: 20vh;
+    font-size: 100px;
+    color: white;
+    background-color: #335fff;
+    background-image: url(1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
